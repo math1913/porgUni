@@ -1,0 +1,4 @@
+c32e21900297ac25c7db8391b7c0040457bf8a05  src/cadena.cpp
+899eb718d24070876f3bef62c702cc2781e9d5fd  src/iterador.cpp
+b3d1412038ae2f71005b42ca8c214091d503c28b  src/abb.cpp
+2d9ae908ae9d01a801ac500e58faba571bc4b851  src/aplicaciones.cpp

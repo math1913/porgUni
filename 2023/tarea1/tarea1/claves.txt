@@ -1,0 +1,3 @@
+7151ba650101b25cc6f40df9aec162aca73d9215  src/fecha.cpp
+70cbb06e89068b356193da2aaf89d0524c8143b7  src/evento.cpp
+ed065774153445ac31245d708f96473590e4edcf  src/agenda.cpp
